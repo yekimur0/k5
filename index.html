@@ -1,0 +1,1162 @@
+<!DOCTYPE html>
+<html lang="ru" class="page">
+  <head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="shortcut icon" href="favicon.ico" type="image/x-icon" />
+  <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+  <meta name="theme-color" content="#111111" />
+  <title>title</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="css/vendor.css" />
+  <link rel="stylesheet" href="css/main.css" />
+  <script defer src="js/main.js"></script>
+</head>
+
+  <body class="page__body">
+    <header class="header">
+  <div class="header__top">
+    <div class="container">
+      <div class="header__top-wrapper">
+        <a href="" class="logo"><img src="../img/logo.svg" alt="" /></a>
+
+        <div class="map">
+          <svg
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="M20 10C20 14.993 14.461 20.193 12.601 21.799C12.4277 21.9293 12.2168 21.9998 12 21.9998C11.7832 21.9998 11.5723 21.9293 11.399 21.799C9.539 20.193 4 14.993 4 10C4 7.87827 4.84285 5.84344 6.34315 4.34315C7.84344 2.84285 9.87827 2 12 2C14.1217 2 16.1566 2.84285 17.6569 4.34315C19.1571 5.84344 20 7.87827 20 10Z"
+              stroke="white"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+            <path
+              d="M12 13C13.6569 13 15 11.6569 15 10C15 8.34315 13.6569 7 12 7C10.3431 7 9 8.34315 9 10C9 11.6569 10.3431 13 12 13Z"
+              stroke="white"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+          </svg>
+          Самара
+        </div>
+
+        <div class="header__actions">
+          <div class="header__phone">
+            <span>Звоните пн-пт: 9-18</span>
+            <a href="">8-000-000-00-00</a>
+          </div>
+
+          <div class="header__socials">
+            <a href="">
+              <svg
+                width="34"
+                height="34"
+                viewBox="0 0 34 34"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <rect width="34" height="34" rx="17" fill="#27A6E5" />
+                <path
+                  d="M23.7999 10.7119L21.2453 24.0484C21.2453 24.0484 20.8879 24.9731 19.906 24.5296L14.0118 19.8497L13.9845 19.8359C14.7806 19.0956 20.9544 13.3473 21.2243 13.0867C21.642 12.6832 21.3827 12.4429 20.8977 12.7478L11.7782 18.745L8.25989 17.5192C8.25989 17.5192 7.70622 17.3152 7.65296 16.8717C7.59899 16.4276 8.27812 16.1873 8.27812 16.1873L22.6211 10.3606C22.6211 10.3606 23.7999 9.82424 23.7999 10.7119Z"
+                  fill="#FEFEFE"
+                />
+              </svg>
+            </a>
+            <a href="">
+              <svg
+                width="34"
+                height="34"
+                viewBox="0 0 34 34"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <rect width="34" height="34" rx="17" fill="#48C95F" />
+                <path
+                  d="M23.7378 10.2531C22.0585 8.57969 19.8195 7.65 17.4561 7.65C12.5427 7.65 8.56219 11.6167 8.56219 16.513C8.56219 18.0625 8.99756 19.612 9.7439 20.9135L8.5 25.5L13.2268 24.2604C14.5329 24.9422 15.9634 25.3141 17.4561 25.3141C22.3695 25.3141 26.35 21.3474 26.35 16.451C26.2878 14.1578 25.4171 11.9266 23.7378 10.2531ZM21.7476 19.674C21.561 20.1698 20.6902 20.6656 20.2549 20.7276C19.8817 20.7896 19.3841 20.7896 18.8866 20.6656C18.5756 20.5417 18.1402 20.4177 17.6427 20.1698C15.4037 19.2401 13.9732 17.0089 13.8488 16.8229C13.7244 16.699 12.9159 15.6453 12.9159 14.5297C12.9159 13.4141 13.4756 12.9182 13.6622 12.6703C13.8488 12.4224 14.0976 12.4224 14.2841 12.4224C14.4085 12.4224 14.5951 12.4224 14.7195 12.4224C14.8439 12.4224 15.0305 12.3604 15.2171 12.7943C15.4037 13.2281 15.839 14.3438 15.9012 14.4057C15.9634 14.5297 15.9634 14.6536 15.9012 14.7776C15.839 14.9016 15.7768 15.0255 15.6524 15.1495C15.528 15.2734 15.4037 15.4594 15.3415 15.5214C15.2171 15.6453 15.0927 15.7693 15.2171 15.9552C15.3415 16.2031 15.7768 16.8849 16.461 17.5047C17.3317 18.2484 18.0159 18.4964 18.2646 18.6203C18.5134 18.7443 18.6378 18.6823 18.7622 18.5583C18.8866 18.4344 19.322 17.9385 19.4463 17.6906C19.5707 17.4427 19.7573 17.5047 19.9439 17.5667C20.1305 17.6286 21.25 18.1865 21.4366 18.3104C21.6854 18.4344 21.8098 18.4964 21.8719 18.5583C21.9341 18.7443 21.9341 19.1781 21.7476 19.674Z"
+                  fill="white"
+                />
+              </svg>
+            </a>
+            <a href="">
+              <svg
+                width="34"
+                height="34"
+                viewBox="0 0 34 34"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <rect width="34" height="34" rx="17" fill="#7C509A" />
+                <path
+                  d="M22.3158 8.11403C19.076 7.49533 15.7116 7.49533 12.4719 8.11403C11.0389 8.42338 9.23207 10.1557 8.92055 11.5169C8.35982 14.1773 8.35982 16.8996 8.92055 19.56C9.29437 20.9212 11.1012 22.6535 12.4719 22.9629C12.5342 22.9629 12.5965 23.0247 12.5965 23.0866V26.9844C12.5965 27.1701 12.8457 27.2938 12.9703 27.1082L14.8394 25.1902C14.8394 25.1902 16.3347 23.6435 16.5839 23.396C16.5839 23.396 16.6462 23.3341 16.7085 23.3341C18.5776 23.396 20.509 23.2104 22.3781 22.901C23.8111 22.5917 25.6179 20.8593 25.9294 19.4981C26.4902 16.8377 26.4902 14.1154 25.9294 11.455C25.5556 10.1557 23.7488 8.42338 22.3158 8.11403ZM22.3781 19.7456C22.0666 20.3643 21.6928 20.8593 21.0698 21.1686C20.8829 21.2305 20.6959 21.2924 20.509 21.3543C20.2598 21.2924 20.0729 21.2305 19.886 21.1686C17.8923 20.3643 16.0232 19.2507 14.5279 17.642C13.7179 16.714 13.0326 15.6622 12.4719 14.5485C12.2226 13.9917 11.9734 13.4967 11.7865 12.9399C11.5996 12.4449 11.9111 11.95 12.2226 11.5788C12.5342 11.2075 12.908 10.9601 13.3441 10.7744C13.6556 10.5888 13.9671 10.7126 14.2164 10.9601C14.7148 11.5788 15.2132 12.1975 15.587 12.878C15.8363 13.3111 15.774 13.8061 15.3378 14.1154C15.2132 14.1773 15.1509 14.2392 15.0263 14.3629C14.964 14.4248 14.8394 14.4867 14.7771 14.6104C14.6525 14.796 14.6525 14.9816 14.7148 15.1672C15.2132 16.5902 16.1478 17.7039 17.5808 18.3226C17.83 18.4464 18.0169 18.5082 18.3284 18.5082C18.7645 18.4464 18.9514 17.9514 19.263 17.7039C19.5745 17.4564 19.9483 17.4564 20.3221 17.642C20.6336 17.8277 20.9452 18.0751 21.319 18.3226C21.6305 18.5701 21.942 18.7557 22.2535 19.0032C22.4404 19.1269 22.5027 19.4363 22.3781 19.7456ZM19.7614 15.1054C19.6368 15.1054 19.6991 15.1054 19.7614 15.1054C19.5122 15.1054 19.4499 14.9816 19.3876 14.796C19.3876 14.6723 19.3876 14.4867 19.3253 14.3629C19.263 14.1154 19.1384 13.868 18.8891 13.6823C18.7645 13.6205 18.6399 13.5586 18.5153 13.4967C18.3284 13.4349 18.2038 13.4349 18.0169 13.4349C17.83 13.373 17.7677 13.2493 17.7677 13.0636C17.7677 12.9399 17.9546 12.8162 18.0792 12.8162C19.076 12.878 19.8237 13.4349 19.9483 14.6104C19.9483 14.6723 19.9483 14.796 19.9483 14.8579C19.9483 14.9816 19.886 15.1054 19.7614 15.1054ZM19.1383 12.3831C18.8268 12.2593 18.5153 12.1356 18.1415 12.0737C18.0169 12.0737 17.83 12.0119 17.7054 12.0119C17.5185 12.0119 17.3938 11.8881 17.4562 11.7025C17.4562 11.5169 17.5808 11.3931 17.7677 11.455C18.3907 11.5169 18.9514 11.6406 19.5122 11.8881C20.6336 12.4449 21.2567 13.373 21.4436 14.6104C21.4436 14.6723 21.4436 14.7341 21.4436 14.796C21.4436 14.9198 21.4436 15.0435 21.4436 15.2291C21.4436 15.291 21.4436 15.3528 21.4436 15.4147C21.3813 15.6622 20.9452 15.7241 20.8829 15.4147C20.8829 15.3528 20.8206 15.2291 20.8206 15.1672C20.8206 14.6104 20.6959 14.0536 20.4467 13.5586C20.0729 13.0018 19.6368 12.6306 19.1383 12.3831ZM22.5027 16.0953C22.3158 16.0953 22.1912 15.9097 22.1912 15.7241C22.1912 15.3528 22.1289 14.9816 22.0666 14.6104C21.8174 12.6306 20.1975 11.0219 18.2661 10.7126C17.9546 10.6507 17.6431 10.6507 17.3938 10.5888C17.2069 10.5888 16.9577 10.5888 16.8954 10.3414C16.8331 10.1557 17.02 9.97013 17.2069 9.97013C17.2692 9.97013 17.3315 9.97013 17.3315 9.97013C19.886 10.032 17.4562 9.97013 17.3315 9.97013C19.9483 10.032 22.1289 11.7644 22.5651 14.3629C22.6274 14.796 22.6897 15.2291 22.6897 15.7241C22.8143 15.9097 22.6897 16.0953 22.5027 16.0953Z"
+                  fill="white"
+                />
+              </svg>
+            </a>
+          </div>
+
+          <button class="btn-reset btn--border header__btn" data-open-modal="cb">
+            Перезвоните мне
+          </button>
+        </div>
+        <div class="burger">
+          <div class="burger__line"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="header__bottom">
+    <div class="container">
+      <nav class="header__nav">
+        <ul class="list-reset header__nav-list">
+          <li>
+            <a href="">ремонт</a>
+          </li>
+          <li>
+            <a href="">Дизайн</a>
+          </li>
+          <li>
+            <a href="">Портфолио</a>
+          </li>
+          <li>
+            <a href="">о компании</a>
+          </li>
+          <li>
+            <a href="">Партнерам</a>
+          </li>
+          <li>
+            <a href="">Блог</a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+</header>
+
+    <main class="main">
+      <section class="hero">
+  <div class="hero__bg">
+    <img src="./img/hero-bg.webp" alt="" />
+  </div>
+
+  <div class="container">
+    <div class="hero__wrapper">
+      <div class="hero__content">
+        <h1 class="hero__title">
+          Ремонт под ключ <br />
+          в Самаре
+        </h1>
+        <p class="hero__desc">
+          Прозрачная смета в день замера. Фиксация цены по договору. <br />
+          Контроль в рабочей группе 101
+        </p>
+
+        <div class="hero__actions">
+          <button type="button" class="btn-reset btn hero__btn" data-open-modal="zamer">
+            <span class="default-text">Вызвать замерщика бесплатно</span>
+            <span class="hover-text">Вызвать замерщика бесплатно →</span>
+          </button>
+          <button class="btn-reset btn--border" type="button" data-open-modal="cb">
+            Консультация онлайн
+          </button>
+        </div>
+
+        <div class="hero__futures">
+          <div class="hero__future">
+            <h2>Смета в день выезда</h2>
+            <p>Понятная смета по работам и материалам в этот же день</p>
+          </div>
+          <div class="hero__future">
+            <h2>Фиксация стоимости</h2>
+            <p>Закрепляем объём работ и правила изменений. Без внезапных доплат.</p>
+          </div>
+          <div class="hero__future">
+            <h2>Рассрочка 0%</h2>
+            <p>Предоставляем рассрочку платежей до 6 месяцев без переплат</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero__form">
+        <div class="form-calc">
+          <div class="form-calc__title">
+            Составим точную смету ремонта <span>и зафиксируем цену</span>
+          </div>
+          <form action="" class="calc-form">
+            <label for="">Вид ремонта</label>
+            <div class="calc-form__options">
+              <div class="calc-form__option">
+                <input type="radio" value="Черновой" name="input-c-1" />
+                <span>Черновой</span>
+              </div>
+              <div class="calc-form__option">
+                <input type="radio" value="Косметический" name="input-c-1" />
+                <span>Косметический</span>
+              </div>
+              <div class="calc-form__option">
+                <input type="radio" value="Капитальный" name="input-c-1" />
+                <span>Капитальный</span>
+              </div>
+              <div class="calc-form__option">
+                <input type="radio" value="Дизайнерский" name="input-c-1" />
+                <span>Дизайнерский</span>
+              </div>
+            </div>
+
+            <div class="calc-form__square">
+              <label for="">Площадь помещения</label>
+              <div class="calc-form__range">
+                <input type="range" class="range-input" min="10" max="40" />
+                <span class="max-value">40 м²</span>
+              </div>
+
+              <div class="calc-form__total">Итого: <span>3 000 000 ₽</span></div>
+            </div>
+
+            <div class="calc-form__actions">
+              <input type="tel" class="input-phone input" placeholder="Телефон*" />
+              <button class="btn-reset btn calc-form__btn">
+                <span class="default-text">Купить сейчас</span>
+                <span class="hover-text">Купить сейчас →</span>
+              </button>
+            </div>
+          </form>
+        </div>
+        <div class="form-policy">
+          <input type="checkbox" />
+          <label for=""
+            >отправляя формы на данном сайте, вы даете согласие на <a href=""
+              >обработку персональных данных</a
+            >
+          </label>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+ <section class="objects">
+  <div class="container">
+    <h2 class="title__section">
+      <span>Реальные объекты</span> <br />
+      — без постановки
+    </h2>
+
+    <div class="objects__nav">
+      <ul class="list-reset objects__nav-list">
+        <li class="objects__nav-item">
+          <button class="btn-reset objects__nav-btn active">Квартиры</button>
+        </li>
+        <li class="objects__nav-item">
+          <button class="btn-reset objects__nav-btn">Дизайн проекты</button>
+        </li>
+        <li class="objects__nav-item">
+          <button class="btn-reset objects__nav-btn">Частные дома</button>
+        </li>
+        <li class="objects__nav-item">
+          <button class="btn-reset objects__nav-btn">Коммерческие помещения</button>
+        </li>
+      </ul>
+    </div>
+
+    <div class="objects__tabs">
+      <div class="objects__tab">
+        <div class="objects__carts">
+          <article class="objects__cart">
+            <a href="" class="objects__cart-link"></a>
+            <div class="objects__cart-img">
+              <img src="../img/cart-img.webp" alt="" class="default-img" />
+              <img src="../img/cart-img-hover.webp" alt="" class="hover-img" />
+            </div>
+            <div class="objects__cart-title">Капитальный ремонт в 2-комнатной квартире</div>
+            <div class="objects__cart-map with-icon">Самара, [район/ЖК]</div>
+
+            <div class="objects__cart-content">
+              <div class="objects__cart-futures">
+                <div class="objects__cart-future">
+                  <span class="with-icon square">43 м²</span>
+                </div>
+                <div class="objects__cart-future">
+                  <span class="with-icon time">5 недель</span>
+                </div>
+                <div class="objects__cart-future">
+                  <span class="with-icon money">1 070 000 ₽</span>
+                </div>
+              </div>
+              <div class="objects__cart-desc">
+                Полный цикл: демонтаж, инженерия, отделка и чистовые работы. Контроль качества
+                по этапам и сдача по акту
+              </div>
+              <a href="" class="objects__cart-btn"
+                >Подробнее
+                <svg
+                  width="14"
+                  height="14"
+                  viewBox="0 0 14 14"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M1.14521 13.8078C1.0194 13.9309 0.848766 14 0.670844 14C0.492923 14 0.322289 13.9309 0.196482 13.8078C0.0706739 13.6847 -2.62093e-06 13.5178 0 13.3437C2.62108e-06 13.1697 0.0706842 13.0028 0.196496 12.8797L6.20697 7L0.196496 1.12031C0.0706842 0.997235 2.63253e-06 0.830316 1.34014e-08 0.656265C-2.60573e-06 0.482215 0.0706739 0.315292 0.196482 0.192219C0.322289 0.0691452 0.492923 2.86102e-06 0.670844 0C0.848766 -2.86102e-06 1.0194 0.0691347 1.14521 0.192204L7.63006 6.53595C7.69236 6.59689 7.74178 6.66923 7.77549 6.74886C7.80921 6.82848 7.82656 6.91382 7.82656 7C7.82656 7.08618 7.80921 7.17152 7.77549 7.25114C7.74178 7.33077 7.69236 7.40311 7.63006 7.46405L1.14521 13.8078ZM6.36993 1.12031L12.3804 7L6.36993 12.8797C6.24412 13.0028 6.17344 13.1697 6.17344 13.3437C6.17344 13.5178 6.24411 13.6847 6.36992 13.8078C6.49573 13.9309 6.66636 14 6.84428 14C7.0222 14 7.19284 13.9309 7.31865 13.8078L13.8035 7.46405C13.8658 7.40311 13.9152 7.33077 13.9489 7.25114C13.9826 7.17152 14 7.08618 14 7C14 6.91382 13.9826 6.82848 13.9489 6.74886C13.9152 6.66923 13.8658 6.59689 13.8035 6.53595L7.31865 0.192204C7.19284 0.0691347 7.0222 -2.86102e-06 6.84428 0C6.66636 2.86102e-06 6.49573 0.0691452 6.36992 0.192219C6.24411 0.315292 6.17344 0.482215 6.17344 0.656265C6.17344 0.830316 6.24412 0.997235 6.36993 1.12031Z"
+                    fill="white"
+                  />
+                </svg>
+              </a>
+            </div>
+          </article>
+          <article class="objects__cart">
+            <a href="" class="objects__cart-link"></a>
+            <div class="objects__cart-img">
+              <img src="../img/cart-img.webp" alt="" class="default-img" />
+              <img src="../img/cart-img-hover.webp" alt="" class="hover-img" />
+            </div>
+            <div class="objects__cart-title">Капитальный ремонт в 2-комнатной квартире</div>
+            <div class="objects__cart-map with-icon">Самара, [район/ЖК]</div>
+
+            <div class="objects__cart-content">
+              <div class="objects__cart-futures">
+                <div class="objects__cart-future">
+                  <span class="with-icon square">43 м²</span>
+                </div>
+                <div class="objects__cart-future">
+                  <span class="with-icon time">5 недель</span>
+                </div>
+                <div class="objects__cart-future">
+                  <span class="with-icon money">1 070 000 ₽</span>
+                </div>
+              </div>
+              <div class="objects__cart-desc">
+                Полный цикл: демонтаж, инженерия, отделка и чистовые работы. Контроль качества
+                по этапам и сдача по акту
+              </div>
+              <a href="" class="objects__cart-btn"
+                >Подробнее
+                <svg
+                  width="14"
+                  height="14"
+                  viewBox="0 0 14 14"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M1.14521 13.8078C1.0194 13.9309 0.848766 14 0.670844 14C0.492923 14 0.322289 13.9309 0.196482 13.8078C0.0706739 13.6847 -2.62093e-06 13.5178 0 13.3437C2.62108e-06 13.1697 0.0706842 13.0028 0.196496 12.8797L6.20697 7L0.196496 1.12031C0.0706842 0.997235 2.63253e-06 0.830316 1.34014e-08 0.656265C-2.60573e-06 0.482215 0.0706739 0.315292 0.196482 0.192219C0.322289 0.0691452 0.492923 2.86102e-06 0.670844 0C0.848766 -2.86102e-06 1.0194 0.0691347 1.14521 0.192204L7.63006 6.53595C7.69236 6.59689 7.74178 6.66923 7.77549 6.74886C7.80921 6.82848 7.82656 6.91382 7.82656 7C7.82656 7.08618 7.80921 7.17152 7.77549 7.25114C7.74178 7.33077 7.69236 7.40311 7.63006 7.46405L1.14521 13.8078ZM6.36993 1.12031L12.3804 7L6.36993 12.8797C6.24412 13.0028 6.17344 13.1697 6.17344 13.3437C6.17344 13.5178 6.24411 13.6847 6.36992 13.8078C6.49573 13.9309 6.66636 14 6.84428 14C7.0222 14 7.19284 13.9309 7.31865 13.8078L13.8035 7.46405C13.8658 7.40311 13.9152 7.33077 13.9489 7.25114C13.9826 7.17152 14 7.08618 14 7C14 6.91382 13.9826 6.82848 13.9489 6.74886C13.9152 6.66923 13.8658 6.59689 13.8035 6.53595L7.31865 0.192204C7.19284 0.0691347 7.0222 -2.86102e-06 6.84428 0C6.66636 2.86102e-06 6.49573 0.0691452 6.36992 0.192219C6.24411 0.315292 6.17344 0.482215 6.17344 0.656265C6.17344 0.830316 6.24412 0.997235 6.36993 1.12031Z"
+                    fill="white"
+                  />
+                </svg>
+              </a>
+            </div>
+          </article>
+          <article class="objects__cart">
+            <a href="" class="objects__cart-link"></a>
+            <div class="objects__cart-img">
+              <img src="../img/cart-img.webp" alt="" class="default-img" />
+              <img src="../img/cart-img-hover.webp" alt="" class="hover-img" />
+            </div>
+            <div class="objects__cart-title">Капитальный ремонт в 2-комнатной квартире</div>
+            <div class="objects__cart-map with-icon">Самара, [район/ЖК]</div>
+
+            <div class="objects__cart-content">
+              <div class="objects__cart-futures">
+                <div class="objects__cart-future">
+                  <span class="with-icon square">43 м²</span>
+                </div>
+                <div class="objects__cart-future">
+                  <span class="with-icon time">5 недель</span>
+                </div>
+                <div class="objects__cart-future">
+                  <span class="with-icon money">1 070 000 ₽</span>
+                </div>
+              </div>
+              <div class="objects__cart-desc">
+                Полный цикл: демонтаж, инженерия, отделка и чистовые работы. Контроль качества
+                по этапам и сдача по акту
+              </div>
+              <a href="" class="objects__cart-btn"
+                >Подробнее
+                <svg
+                  width="14"
+                  height="14"
+                  viewBox="0 0 14 14"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M1.14521 13.8078C1.0194 13.9309 0.848766 14 0.670844 14C0.492923 14 0.322289 13.9309 0.196482 13.8078C0.0706739 13.6847 -2.62093e-06 13.5178 0 13.3437C2.62108e-06 13.1697 0.0706842 13.0028 0.196496 12.8797L6.20697 7L0.196496 1.12031C0.0706842 0.997235 2.63253e-06 0.830316 1.34014e-08 0.656265C-2.60573e-06 0.482215 0.0706739 0.315292 0.196482 0.192219C0.322289 0.0691452 0.492923 2.86102e-06 0.670844 0C0.848766 -2.86102e-06 1.0194 0.0691347 1.14521 0.192204L7.63006 6.53595C7.69236 6.59689 7.74178 6.66923 7.77549 6.74886C7.80921 6.82848 7.82656 6.91382 7.82656 7C7.82656 7.08618 7.80921 7.17152 7.77549 7.25114C7.74178 7.33077 7.69236 7.40311 7.63006 7.46405L1.14521 13.8078ZM6.36993 1.12031L12.3804 7L6.36993 12.8797C6.24412 13.0028 6.17344 13.1697 6.17344 13.3437C6.17344 13.5178 6.24411 13.6847 6.36992 13.8078C6.49573 13.9309 6.66636 14 6.84428 14C7.0222 14 7.19284 13.9309 7.31865 13.8078L13.8035 7.46405C13.8658 7.40311 13.9152 7.33077 13.9489 7.25114C13.9826 7.17152 14 7.08618 14 7C14 6.91382 13.9826 6.82848 13.9489 6.74886C13.9152 6.66923 13.8658 6.59689 13.8035 6.53595L7.31865 0.192204C7.19284 0.0691347 7.0222 -2.86102e-06 6.84428 0C6.66636 2.86102e-06 6.49573 0.0691452 6.36992 0.192219C6.24411 0.315292 6.17344 0.482215 6.17344 0.656265C6.17344 0.830316 6.24412 0.997235 6.36993 1.12031Z"
+                    fill="white"
+                  />
+                </svg>
+              </a>
+            </div>
+          </article>
+        </div>
+
+        <div class="objects__more">
+          <a href="" class="btn--border">Смотреть больше</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+      <section class="cb-orange">
+  <div class="container">
+    <div class="cb-orange__wrapper">
+      <div class="cb-orange__content">
+        <div class="title__section">Поможем понять бюджет и риски — до старта ремонта</div>
+        <div class="text-16">Оставьте свои данные для профессиональной консультации по проекту</div>
+
+        <form action="" class="cb-orange-form">
+          <div class="cb-orange-form__row">
+            <input type="text" class="input" placeholder="Ваше имя" />
+            <input type="text" class="input" placeholder="Телеофн* " />
+          </div>
+          <div class="cb-orange-form__bottom">
+            <div class="form-policy">
+              <input type="checkbox" />
+              <label for=""
+                >отправляя формы на данном сайте, вы даете согласие на <a href=""
+                  >обработку персональных данных</a
+                >
+              </label>
+            </div>
+            <button class="btn-reset btn form-btn">Получить консультацию</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+ <section class="video">
+  <div class="container">
+    <h2 class="title__section">
+      Познакомьтесь с нашим <br />
+      <span>подходом к работе</span>
+    </h2>
+  </div>
+
+  <div class="video__block">
+    <video src="" poster="../img/video-poster.webp"></video>
+    <button class="btn-reset play-video" type="button">
+      <svg
+        style="pointer-events: nonea"
+        width="160"
+        height="160"
+        viewBox="0 0 160 160"
+        fill="none"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <rect x="0.5" y="0.5" width="159" height="159" rx="79.5" stroke="white" />
+        <path d="M112 80L64 107.713V52.2872L112 80Z" fill="white" />
+      </svg>
+    </button>
+  </div>
+</section>
+
+      <section class="before-after">
+  <div class="container">
+    <h2 class="title__section"><span>K5</span> — это не просто ремонт</h2>
+    <p class="text-16">
+      создаем стильные, функциональные пространства под ключ, с прозрачными сметами и ответственным
+      отношением к срокам
+
+    <div class="before-after__slider">
+      <div class="slider">
+          <picture>
+            <img src="../img/img-before.webp" alt="До" class="slider__img slider__img--before">
+          </picture>
+          <picture>
+            <img src="../img/img-after.webp" alt="После" class="slider__img slider__img--after">
+          </picture>
+          <label for="slider-range"  class="visually-hidden">Показать картинку до или после</label>
+          <input type="range" class="slider__range-js" min="0" max="100" value="50" step="1" id="slider-range">
+          <div class="slider__range-visible"></div>
+        </div>
+        <div class="slider">
+          <picture>
+            <img src="../img/img-before.webp" alt="До" class="slider__img slider__img--before">
+          </picture>
+          <picture>
+            <img src="../img/img-after.webp" alt="После" class="slider__img slider__img--after">
+          </picture>
+          <label for="slider-range"  class="visually-hidden">Показать картинку до или после</label>
+          <input type="range" class="slider__range-js" min="0" max="100" value="50" step="1" id="slider-range">
+          <div class="slider__range-visible"></div>
+        </div>
+    </div>
+    </div>
+
+  </div>
+</section>
+ <section class="spec">
+  <div class="container">
+    <div class="spec__wrapper">
+      <div class="spec__content">
+        <h2 class="title__section">
+          СПЕЦИАЛИЗИРУЕМСЯ НА РАЗРАБОТКЕ УНИКАЛЬНЫХ ИНТЕРЬЕРНЫХ РЕШЕНИЙ
+        </h2>
+        <div class="text-16">
+          Предлагаем широкий спектр услуг по созданию индивидуального дизайна интерьера, который
+          подчеркнёт вашу индивидуальность и сделает ваше жилище неповторимым.
+        </div>
+        <ul class="list-reset list">
+          <li class="text-16">Работаем в приложении 101 группу, где есть прозрачные сметы</li>
+          <li class="text-16">Делаем сметы в день приезда</li>
+          <li class="text-16">Свои штатные специалисты</li>
+          <li class="text-16">Своя база материалов</li>
+        </ul>
+
+        <form action="" class="spec-form">
+          <div class="spec-form__row">
+            <input type="text" class="input" placeholder="Площадь*" />
+            <div class="select-block">
+              <select id="type-remont" class="input custom-select">
+                <option value="Тип ремонта">Тип ремонта</option>
+                <option value="Тип ремонта">Тип ремонта 2</option>
+                <option value="Тип ремонта">Тип ремонта 3</option>
+              </select>
+            </div>
+            <input type="text" class="input" placeholder="Имя*" />
+            <input type="text" class="input" placeholder="Телефон*" />
+          </div>
+
+          <div class="spec-form__bottom">
+            <div class="form-policy">
+              <input type="checkbox" />
+              <label for=""
+                >Отправляя данные вы соглашаетесь с <a href="">политикой конфиденциальности</a>
+              </label>
+            </div>
+            <button class="btn-reset btn calc-form__btn">
+              <span class="default-text">Получить консультацию</span>
+              <span class="hover-text">Получить консультацию →</span>
+            </button>
+          </div>
+        </form>
+      </div>
+      <div class="spec__image">
+        <img src="../img/spec-img.webp" alt="" />
+      </div>
+    </div>
+  </div>
+</section>
+
+      <section class="work">
+  <div class="container">
+    <h2 class="title__section">
+      <span>Полный цикл работ</span> <br />
+      — от замера до сдачи под ключ
+    </h2>
+
+    <div class="work__items">
+      <div class="work__item">
+        <div class="work__item-img">
+          <img src="../img/work-img.webp" alt="Водоснабжение и сантехника" />
+        </div>
+
+        <div class="work__item-content">
+          <div class="top">
+            <div class="work__item-title">Водоснабжение и сантехника</div>
+            <div class="work__item-price">от 500 000 ₽</div>
+          </div>
+          <div class="text-16">
+            Монтаж качественной системы водоснабжения для вашего дома. Монтаж сантехники под ключ!
+          </div>
+        </div>
+      </div>
+      <div class="work__item">
+        <div class="work__item-img">
+          <img src="../img/work-img.webp" alt="Водоснабжение и сантехника" />
+        </div>
+
+        <div class="work__item-content">
+          <div class="top">
+            <div class="work__item-title">Водоснабжение и сантехника</div>
+            <div class="work__item-price">от 500 000 ₽</div>
+          </div>
+          <div class="text-16">
+            Монтаж качественной системы водоснабжения для вашего дома. Монтаж сантехники под ключ!
+          </div>
+        </div>
+      </div>
+      <div class="work__item">
+        <div class="work__item-img">
+          <img src="../img/work-img.webp" alt="Водоснабжение и сантехника" />
+        </div>
+
+        <div class="work__item-content">
+          <div class="top">
+            <div class="work__item-title">Водоснабжение и сантехника</div>
+            <div class="work__item-price">от 500 000 ₽</div>
+          </div>
+          <div class="text-16">
+            Монтаж качественной системы водоснабжения для вашего дома. Монтаж сантехники под ключ!
+          </div>
+        </div>
+      </div>
+      <div class="work__item">
+        <div class="work__item-img">
+          <img src="../img/work-img.webp" alt="Водоснабжение и сантехника" />
+        </div>
+
+        <div class="work__item-content">
+          <div class="top">
+            <div class="work__item-title">Водоснабжение и сантехника</div>
+            <div class="work__item-price">от 500 000 ₽</div>
+          </div>
+          <div class="text-16">
+            Монтаж качественной системы водоснабжения для вашего дома. Монтаж сантехники под ключ!
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+ <section class="gallery">
+  <div class="container">
+    <h2 class="title__section">
+      ВЫПОЛНЯЕМ РЕМОНТ КВАРТИР В ЖК <br />
+      <span>САМЫХ КРУПНЫХ ЗАСТРОЙЩИКОВ</span>
+    </h2>
+  </div>
+  <div class="swiper swiper__gallery">
+    <div class="swiper-wrapper">
+      <div class="swiper-slide gallery__slide">
+        <img src="../img/gallery/1.webp" alt="" />
+      </div>
+      <div class="swiper-slide gallery__slide">
+        <img src="../img/gallery/2.webp" alt="" />
+      </div>
+      <div class="swiper-slide gallery__slide">
+        <img src="../img/gallery/3.webp" alt="" />
+      </div>
+      <div class="swiper-slide gallery__slide">
+        <img src="../img/gallery/4.webp" alt="" />
+      </div>
+      <div class="swiper-slide gallery__slide">
+        <img src="../img/gallery/5.webp" alt="" />
+      </div>
+    </div>
+  </div>
+</section>
+
+      <section class="format">
+  <div class="container">
+    <h2 class="title__section">
+      <span>Подбираем формат ремонта</span> <br />
+      под состояние квартиры и вашу цель
+    </h2>
+
+    <div class="format__nav">
+      <ul class="list-reset format__nav-list">
+        <li class="format__nav-item">
+          <button class="btn-reset format__nav-btn active">Черновой</button>
+        </li>
+        <li class="format__nav-item">
+          <button class="btn-reset format__nav-btn">Косметический</button>
+        </li>
+        <li class="format__nav-item">
+          <button class="btn-reset format__nav-btn">Капитальный</button>
+        </li>
+        <li class="format__nav-item">
+          <button class="btn-reset format__nav-btn">Дизайнерский</button>
+        </li>
+      </ul>
+    </div>
+
+    <div class="format__tabs">
+      <div class="format__tab">
+        <div class="format__block">
+          <div class="left">
+            <h3>черновой ремонт</h3>
+            <p>Если нужен надёжный фундамент под чистовую отделку</p>
+            <h4>Кому подходит</h4>
+            <p>Подготовка квартиры к чистовой отделке: инженерия, выравнивание, базовые работы</p>
+            <h4>Состав</h4>
+            <ul class="list-reset">
+              <li>
+                Демонтаж старых покрытий и конструкций: удаление старых обоев, плитки, полов
+                и других элементов.
+              </li>
+              <li>Выравнивание стен, потолков и полов: штукатурка, шпаклевка, стяжка пола.</li>
+              <li>
+                Электромонтажные работы: прокладка новых электрических кабелей, установка розеток и
+                выключателей.
+              </li>
+              <li>
+                Сантехнические работы: замена или установка труб, радиаторов, сантехнического
+                оборудования.
+              </li>
+              <li>
+                Установка перегородок и конструкций: монтаж гипсокартонных перегородок, арок, ниш.
+              </li>
+            </ul>
+
+            <div class="bottom">
+              <div class="block">
+                <svg>
+                  <use href="../img/sprite.svg#clock"></use>
+                </svg>
+                от ____ дней
+              </div>
+              <div class="block">
+                <svg>
+                  <use href="../img/sprite.svg#money"></use>
+                </svg>
+                от _______ м²
+              </div>
+              <button type="button" class="btn-reset btn">
+                <span class="default-text">Рассчитать стоимость</span>
+                <span class="hover-text">Рассчитать стоимость →</span>
+              </button>
+            </div>
+          </div>
+          <div class="right">
+            <div class="main-image">
+              <img src="../img/format/main-img.webp" alt="" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+ <section class="complex">
+  <div class="container">
+    <h2 class="title__section">
+      <span>Полный комплекс работ</span> <br />
+      от дизайн проекта до мебели
+    </h2>
+    <div class="text-16">Доверьтесь нам и въезжайте в готовое помещение</div>
+  </div>
+
+  <div class="complex__dots">
+    <div class="complex__dot first">
+      <div class="complex__dot-text">
+        <p>Штукатурка стен и потолков</p>
+        <span>Небольшой текст про штукатурные работы</span>
+      </div>
+    </div>
+    <div class="complex__dot second">
+      <div class="complex__dot-text">
+        <p>Штукатурка стен и потолков</p>
+        <span>Небольшой текст про штукатурные работы</span>
+      </div>
+    </div>
+    <div class="complex__dot three">
+      <div class="complex__dot-text">
+        <p>Штукатурка стен и потолков</p>
+        <span>Небольшой текст про штукатурные работы</span>
+      </div>
+    </div>
+    <div class="complex__dot four">
+      <div class="complex__dot-text">
+        <p>Штукатурка стен и потолков</p>
+        <span>Небольшой текст про штукатурные работы</span>
+      </div>
+    </div>
+    <div class="complex__dot five">
+      <div class="complex__dot-text">
+        <p>Штукатурка стен и потолков</p>
+        <span>Небольшой текст про штукатурные работы</span>
+      </div>
+    </div>
+    <div class="complex__dot six">
+      <div class="complex__dot-text">
+        <p>Штукатурка стен и потолков</p>
+        <span>Небольшой текст про штукатурные работы</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+      <section class="reviews">
+  <div class="container">
+    <h2 class="title__section">
+      <span>Отзывы</span> <br />
+      про нашу работу
+    </h2>
+
+    <div class="reviews__slider">
+      <div class="swiper swiper__reviews">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide reviews__slide">
+            <img src="../img/reviews.webp" alt="" />
+          </div>
+          <div class="swiper-slide reviews__slide">
+            <img src="../img/reviews.webp" alt="" />
+          </div>
+          <div class="swiper-slide reviews__slide">
+            <img src="../img/reviews.webp" alt="" />
+          </div>
+          <div class="swiper-slide reviews__slide">
+            <img src="../img/reviews.webp" alt="" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+ <section class="cb-calc">
+  <div class="container">
+    <div class="cb-calc__wrapper">
+      <div class="title__section cb-calc__title">
+        Просчитаем точную стоимость проекта и зафиксируем цену
+      </div>
+
+      <form action="" class="cb-calc-form">
+        <div class="cb-calc-form-top">
+          <div class="options">
+            <label for="">Нужен ли дизайн-проект?</label>
+            <div class="options-block">
+              <div class="option">
+                <input type="radio" value="Да" />
+                <span>Да</span>
+              </div>
+              <div class="option">
+                <input type="radio" value="Без проекта" />
+                <span>Без проекта</span>
+              </div>
+              <div class="option">
+                <input type="radio" value="Проект есть" />
+                <span>Проект есть</span>
+              </div>
+            </div>
+          </div>
+          <div class="square">
+            <label for="">Площадь помещения</label>
+            <div class="square-select">
+              <select id="square-select" class="input custom-select">
+                <option value="">40</option>
+                <option value="">40</option>
+                <option value="">40</option>
+              </select>
+            </div>
+          </div>
+        </div>
+        <div class="type-remont-select">
+          <select name="" id="type-remont-2" class="input custom-select">
+            <option value="">Тип ремонта</option>
+          </select>
+        </div>
+        <div class="row">
+          <input type="text" class="input" placeholder="Имя*" />
+          <input type="text" class="input input-phone" placeholder="Телефон*" />
+        </div>
+
+        <div class="cb-calc-form__bottom">
+          <div class="form-policy">
+            <input type="checkbox" />
+            <label for=""
+              >отправляя формы на данном сайте, вы даете согласие на обработку персональных данных
+            </label>
+          </div>
+          <button class="btn-reset btn calc-form__btn">
+            <span class="default-text">Получить стоимость </span>
+            <span class="hover-text">Получить стоимость →</span>
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+      <section class="faq">
+  <div class="container">
+    <h2 class="title__section">У нас часто спрашивают</h2>
+
+    <div class="faq__wrapper">
+      <div class="faq__items">
+        <div class="faq__item">
+          <div class="faq__item-head">
+            <div class="faq__item-title">Как рассчитывается стоимость ремонта моей квартиры?</div>
+            <div class="faq__item-toggler" aria-label="Открыть вопрос"></div>
+          </div>
+          <div class="faq__item-bottom">
+            <div class="faq__item-content">
+              Стоимость ремонта рассчитывается индивидуально для каждого проекта. Мы проводим
+              замеры, обсуждаем задачи и составляем подробную смету. Окончательная сумма фиксируется
+              договором и после этого не выходит за рамки сметы. Помимо ремонта квартиры вы можете
+              заказать у нас производство мебели и даже поставку бытовой техники.
+            </div>
+          </div>
+        </div>
+        <div class="faq__item">
+          <div class="faq__item-head">
+            <div class="faq__item-title">Как рассчитывается стоимость ремонта моей квартиры?</div>
+            <div class="faq__item-toggler" aria-label="Открыть вопрос"></div>
+          </div>
+          <div class="faq__item-bottom">
+            <div class="faq__item-content">
+              Стоимость ремонта рассчитывается индивидуально для каждого проекта. Мы проводим
+              замеры, обсуждаем задачи и составляем подробную смету. Окончательная сумма фиксируется
+              договором и после этого не выходит за рамки сметы. Помимо ремонта квартиры вы можете
+              заказать у нас производство мебели и даже поставку бытовой техники.
+            </div>
+          </div>
+        </div>
+        <div class="faq__item">
+          <div class="faq__item-head">
+            <div class="faq__item-title">Как рассчитывается стоимость ремонта моей квартиры?</div>
+            <div class="faq__item-toggler" aria-label="Открыть вопрос"></div>
+          </div>
+          <div class="faq__item-bottom">
+            <div class="faq__item-content">
+              Стоимость ремонта рассчитывается индивидуально для каждого проекта. Мы проводим
+              замеры, обсуждаем задачи и составляем подробную смету. Окончательная сумма фиксируется
+              договором и после этого не выходит за рамки сметы. Помимо ремонта квартиры вы можете
+              заказать у нас производство мебели и даже поставку бытовой техники.
+            </div>
+          </div>
+        </div>
+        <div class="faq__item">
+          <div class="faq__item-head">
+            <div class="faq__item-title">Как рассчитывается стоимость ремонта моей квартиры?</div>
+            <div class="faq__item-toggler" aria-label="Открыть вопрос"></div>
+          </div>
+          <div class="faq__item-bottom">
+            <div class="faq__item-content">
+              Стоимость ремонта рассчитывается индивидуально для каждого проекта. Мы проводим
+              замеры, обсуждаем задачи и составляем подробную смету. Окончательная сумма фиксируется
+              договором и после этого не выходит за рамки сметы. Помимо ремонта квартиры вы можете
+              заказать у нас производство мебели и даже поставку бытовой техники.
+            </div>
+          </div>
+        </div>
+        <div class="faq__item">
+          <div class="faq__item-head">
+            <div class="faq__item-title">Как рассчитывается стоимость ремонта моей квартиры?</div>
+            <div class="faq__item-toggler" aria-label="Открыть вопрос"></div>
+          </div>
+          <div class="faq__item-bottom">
+            <div class="faq__item-content">
+              Стоимость ремонта рассчитывается индивидуально для каждого проекта. Мы проводим
+              замеры, обсуждаем задачи и составляем подробную смету. Окончательная сумма фиксируется
+              договором и после этого не выходит за рамки сметы. Помимо ремонта квартиры вы можете
+              заказать у нас производство мебели и даже поставку бытовой техники.
+            </div>
+          </div>
+        </div>
+        <div class="faq__item">
+          <div class="faq__item-head">
+            <div class="faq__item-title">Как рассчитывается стоимость ремонта моей квартиры?</div>
+            <div class="faq__item-toggler" aria-label="Открыть вопрос"></div>
+          </div>
+          <div class="faq__item-bottom">
+            <div class="faq__item-content">
+              Стоимость ремонта рассчитывается индивидуально для каждого проекта. Мы проводим
+              замеры, обсуждаем задачи и составляем подробную смету. Окончательная сумма фиксируется
+              договором и после этого не выходит за рамки сметы. Помимо ремонта квартиры вы можете
+              заказать у нас производство мебели и даже поставку бытовой техники.
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="faq__form">
+        <div class="faq__form-title">Остались вопросы?</div>
+        <div class="faq__form-desc text-16">
+          Получите консультацию от специалиста Полигаль Восток
+        </div>
+        <form action="" class="faq-form">
+          <input type="text" class="input" placeholder="Имя*" />
+          <input type="text" class="input input-phone" placeholder="Телефон*" />
+          <div class="form-policy">
+            <input type="checkbox" />
+            <label for=""
+              >отправляя формы на данном сайте, вы даете согласие на <a href=""
+                >обработку персональных данных</a
+              >
+            </label>
+          </div>
+          <button class="btn-reset btn faq-form-btn">Получить консультацию</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+    </main>
+
+    <section class="map">
+  <div class="container">
+    <div class="map__contacts">
+      <div class="subtitle">Офис в Самаре</div>
+
+      <div class="map__contacts-info">
+        <div class="info-block">
+          <svg>
+            <use href="./img/sprite.svg#map-pin"></use>
+          </svg>
+          <div class="text-16">г. Самара, улица Садовая, 291</div>
+        </div>
+        <div class="info-block">
+          <svg>
+            <use href="./img/sprite.svg#clock"></use>
+          </svg>
+          <div class="text-16">
+            <span>Режим работы:</span>
+            Пн-Пт 09:00 — 18:00. Сб-Вс: выходной
+          </div>
+        </div>
+        <div class="info-block">
+          <svg>
+            <use href="./img/sprite.svg#phone"></use>
+          </svg>
+          <div class="text-16">
+            <span>Телефон:</span>
+            <a href="">+7 927 009-30-30</a>
+          </div>
+        </div>
+        <div class="info-block">
+          <svg>
+            <use href="./img/sprite.svg#mail"></use>
+          </svg>
+          <div class="text-16">
+            <span>Телефон:</span>
+            <a href="">info@k5remont.ru</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="map__block">
+    <img src="../img/map.webp" alt="" />
+  </div>
+</section>
+ <footer class="footer">
+  <div class="container">
+    <div class="footer__top">
+      <a href="" class="footer__logo">
+        <img src="../img/k5.svg" alt="" />
+      </a>
+
+      <div class="footer__menu">
+        <nav class="footer__nav">
+          <ul class="list-reset footer__nav-list">
+            <li>
+              <a href="">Ремонт квартир</a>
+            </li>
+            <li>
+              <a href="">Ремонт домов</a>
+            </li>
+            <li>
+              <a href="">Коммерческие помещения</a>
+            </li>
+            <li>
+              <a href="">Дизайн</a>
+            </li>
+            <li>
+              <a href="">Портфолио</a>
+            </li>
+            <li>
+              <a href="">Контакты</a>
+            </li>
+            <li>
+              <a href="">Партнерам</a>
+            </li>
+            <li>
+              <a href="">Блог</a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+
+      <div class="footer__contacts">
+        <div class="footer__contacts-actions">
+          <a class="phone" href="">
+            <span>Звоните пн-пт: 9-18</span>
+            8-000-000-00-00
+          </a>
+          <div class="socials">
+            <a href="">
+              <svg
+                width="34"
+                height="34"
+                viewBox="0 0 34 34"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <rect width="34" height="34" rx="17" fill="#27A6E5" />
+                <path
+                  d="M23.8 10.7121L21.2454 24.0486C21.2454 24.0486 20.888 24.9733 19.9061 24.5298L14.0119 19.8499L13.9846 19.8361C14.7807 19.0958 20.9546 13.3475 21.2244 13.0869C21.6421 12.6834 21.3828 12.4431 20.8978 12.748L11.7783 18.7452L8.26002 17.5193C8.26002 17.5193 7.70634 17.3154 7.65308 16.8719C7.59911 16.4277 8.27824 16.1875 8.27824 16.1875L22.6212 10.3608C22.6212 10.3608 23.8 9.82444 23.8 10.7121Z"
+                  fill="#FEFEFE"
+                />
+              </svg>
+            </a>
+            <a href="">
+              <svg
+                width="34"
+                height="34"
+                viewBox="0 0 34 34"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <rect width="34" height="34" rx="17" fill="#48C95F" />
+                <path
+                  d="M23.7378 10.2535C22.0585 8.58008 19.8195 7.65039 17.4561 7.65039C12.5427 7.65039 8.56219 11.6171 8.56219 16.5134C8.56219 18.0629 8.99756 19.6124 9.7439 20.9139L8.5 25.5004L13.2268 24.2608C14.5329 24.9426 15.9634 25.3145 17.4561 25.3145C22.3695 25.3145 26.35 21.3478 26.35 16.4514C26.2878 14.1582 25.4171 11.927 23.7378 10.2535ZM21.7476 19.6743C21.561 20.1702 20.6902 20.666 20.2549 20.728C19.8817 20.79 19.3841 20.79 18.8866 20.666C18.5756 20.5421 18.1402 20.4181 17.6427 20.1702C15.4037 19.2405 13.9732 17.0092 13.8488 16.8233C13.7244 16.6993 12.9159 15.6457 12.9159 14.5301C12.9159 13.4145 13.4756 12.9186 13.6622 12.6707C13.8488 12.4228 14.0976 12.4228 14.2841 12.4228C14.4085 12.4228 14.5951 12.4228 14.7195 12.4228C14.8439 12.4228 15.0305 12.3608 15.2171 12.7947C15.4037 13.2285 15.839 14.3441 15.9012 14.4061C15.9634 14.5301 15.9634 14.654 15.9012 14.778C15.839 14.902 15.7768 15.0259 15.6524 15.1499C15.528 15.2738 15.4037 15.4598 15.3415 15.5217C15.2171 15.6457 15.0927 15.7697 15.2171 15.9556C15.3415 16.2035 15.7768 16.8853 16.461 17.5051C17.3317 18.2488 18.0159 18.4967 18.2646 18.6207C18.5134 18.7447 18.6378 18.6827 18.7622 18.5587C18.8866 18.4348 19.322 17.9389 19.4463 17.691C19.5707 17.4431 19.7573 17.5051 19.9439 17.5671C20.1305 17.629 21.25 18.1868 21.4366 18.3108C21.6854 18.4348 21.8098 18.4967 21.8719 18.5587C21.9341 18.7447 21.9341 19.1785 21.7476 19.6743Z"
+                  fill="white"
+                />
+              </svg>
+            </a>
+            <a href="">
+              <svg
+                width="34"
+                height="34"
+                viewBox="0 0 34 34"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <rect width="34" height="34" rx="17" fill="#7C509A" />
+                <path
+                  d="M22.3158 8.11442C19.076 7.49572 15.7116 7.49572 12.4719 8.11442C11.0389 8.42377 9.23207 10.1561 8.92055 11.5173C8.35982 14.1777 8.35982 16.9 8.92055 19.5604C9.29437 20.9216 11.1012 22.6539 12.4719 22.9633C12.5342 22.9633 12.5965 23.0251 12.5965 23.087V26.9848C12.5965 27.1704 12.8457 27.2942 12.9703 27.1086L14.8394 25.1906C14.8394 25.1906 16.3347 23.6438 16.5839 23.3964C16.5839 23.3964 16.6462 23.3345 16.7085 23.3345C18.5776 23.3964 20.509 23.2107 22.3781 22.9014C23.8111 22.592 25.6179 20.8597 25.9294 19.4985C26.4902 16.8381 26.4902 14.1158 25.9294 11.4554C25.5556 10.1561 23.7488 8.42377 22.3158 8.11442ZM22.3781 19.746C22.0666 20.3647 21.6928 20.8597 21.0698 21.169C20.8829 21.2309 20.6959 21.2928 20.509 21.3546C20.2598 21.2928 20.0729 21.2309 19.886 21.169C17.8923 20.3647 16.0232 19.2511 14.5279 17.6424C13.7179 16.7144 13.0326 15.6626 12.4719 14.5489C12.2226 13.9921 11.9734 13.4971 11.7865 12.9403C11.5996 12.4453 11.9111 11.9504 12.2226 11.5791C12.5342 11.2079 12.908 10.9604 13.3441 10.7748C13.6556 10.5892 13.9671 10.713 14.2164 10.9604C14.7148 11.5791 15.2132 12.1979 15.587 12.8784C15.8363 13.3115 15.774 13.8065 15.3378 14.1158C15.2132 14.1777 15.1509 14.2396 15.0263 14.3633C14.964 14.4252 14.8394 14.487 14.7771 14.6108C14.6525 14.7964 14.6525 14.982 14.7148 15.1676C15.2132 16.5906 16.1478 17.7043 17.5808 18.323C17.83 18.4467 18.0169 18.5086 18.3284 18.5086C18.7645 18.4467 18.9514 17.9518 19.263 17.7043C19.5745 17.4568 19.9483 17.4568 20.3221 17.6424C20.6336 17.828 20.9452 18.0755 21.319 18.323C21.6305 18.5705 21.942 18.7561 22.2535 19.0036C22.4404 19.1273 22.5027 19.4367 22.3781 19.746ZM19.7614 15.1058C19.6368 15.1058 19.6991 15.1058 19.7614 15.1058C19.5122 15.1058 19.4499 14.982 19.3876 14.7964C19.3876 14.6727 19.3876 14.4871 19.3253 14.3633C19.263 14.1158 19.1384 13.8683 18.8891 13.6827C18.7645 13.6209 18.6399 13.559 18.5153 13.4971C18.3284 13.4353 18.2038 13.4353 18.0169 13.4353C17.83 13.3734 17.7677 13.2496 17.7677 13.064C17.7677 12.9403 17.9546 12.8166 18.0792 12.8166C19.076 12.8784 19.8237 13.4353 19.9483 14.6108C19.9483 14.6727 19.9483 14.7964 19.9483 14.8583C19.9483 14.982 19.886 15.1058 19.7614 15.1058ZM19.1383 12.3835C18.8268 12.2597 18.5153 12.136 18.1415 12.0741C18.0169 12.0741 17.83 12.0122 17.7054 12.0122C17.5185 12.0122 17.3938 11.8885 17.4562 11.7029C17.4562 11.5173 17.5808 11.3935 17.7677 11.4554C18.3907 11.5173 18.9514 11.641 19.5122 11.8885C20.6336 12.4453 21.2567 13.3734 21.4436 14.6108C21.4436 14.6727 21.4436 14.7345 21.4436 14.7964C21.4436 14.9201 21.4436 15.0439 21.4436 15.2295C21.4436 15.2914 21.4436 15.3532 21.4436 15.4151C21.3813 15.6626 20.9452 15.7245 20.8829 15.4151C20.8829 15.3532 20.8205 15.2295 20.8205 15.1676C20.8205 14.6108 20.6959 14.054 20.4467 13.559C20.0729 13.0022 19.6368 12.6309 19.1383 12.3835ZM22.5027 16.0957C22.3158 16.0957 22.1912 15.9101 22.1912 15.7245C22.1912 15.3532 22.1289 14.982 22.0666 14.6108C21.8174 12.6309 20.1975 11.0223 18.2661 10.713C17.9546 10.6511 17.6431 10.6511 17.3938 10.5892C17.2069 10.5892 16.9577 10.5892 16.8954 10.3417C16.8331 10.1561 17.02 9.97052 17.2069 9.97052C17.2692 9.97052 17.3315 9.97052 17.3315 9.97052C17.4562 9.97052 19.886 10.0324 17.3315 9.97052C19.9483 10.0324 22.1289 11.7648 22.5651 14.3633C22.6274 14.7964 22.6897 15.2295 22.6897 15.7245C22.8143 15.9101 22.6897 16.0957 22.5027 16.0957Z"
+                  fill="white"
+                />
+              </svg>
+            </a>
+          </div>
+        </div>
+        <p>
+          <svg
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="M20 10C20 14.993 14.461 20.193 12.601 21.799C12.4277 21.9293 12.2168 21.9998 12 21.9998C11.7832 21.9998 11.5723 21.9293 11.399 21.799C9.539 20.193 4 14.993 4 10C4 7.87827 4.84285 5.84344 6.34315 4.34315C7.84344 2.84285 9.87827 2 12 2C14.1217 2 16.1566 2.84285 17.6569 4.34315C19.1571 5.84344 20 7.87827 20 10Z"
+              stroke="white"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+            <path
+              d="M12 13C13.6569 13 15 11.6569 15 10C15 8.34315 13.6569 7 12 7C10.3431 7 9 8.34315 9 10C9 11.6569 10.3431 13 12 13Z"
+              stroke="white"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+          </svg>
+          Самара, ул Какая-то, дом офис
+        </p>
+        <button class="btn-reset btn--border" data-open-modal="cb">Записаться на замер</button>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <p>ИНН 0000000000/КПП 0000000</p>
+      <a href="">Политика конфиденциальности</a>
+      <p>© Компания К5</p>
+    </div>
+  </div>
+</footer>
+
+  </body>
+</html>
